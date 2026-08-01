@@ -1,3 +1,7 @@
+# This is the React Props Project 
+<br>
+In this project i build a job poster Layout using component and props
+<br>
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
