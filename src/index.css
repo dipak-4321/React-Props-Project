@@ -1,0 +1,112 @@
+*{
+  padding: 0;
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+body {
+  background-color: lightslategray;
+
+}
+.parent {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+
+  padding: 20px; 
+  
+}
+.container {
+  background-color: white;
+  width: 260px;
+  height: 310px;
+  padding: 30px 20px;
+  border-radius: 20px;
+  margin: 10px;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+}
+.header img {
+  height: 54px;
+  width: 54px;
+  border-radius: 50%;
+  border: 1px solid grey;
+  padding: 5px;
+
+}
+.header button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 80px;
+  height: 35px;
+  border-radius: 10px;
+  border: none;
+  font-size:16px;
+  font-weight: 500;
+
+
+}
+.halfs {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 85%;
+  
+}
+.center {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  
+  height: 60%;
+  
+}
+.center h3 {
+    font-size: 17px;
+}
+.center h2 {
+    font-size: 20px;
+}
+.center h3 span {
+    font-size: 10px;
+    font-weight: 200;
+}
+.center div {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  margin-left: 5px;
+  font-size: 13px;
+  
+}
+.workdetails {
+  border: none;
+  padding: 2px 4px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
+  background-color: #E9E9E9;
+  font-weight: 500;
+}
+.forfooter {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding-top: 15px;
+}
+.forfooter p {
+  font-size: 11px;
+  color: #7f7d7d;
+}
+.forfooter div h3 {
+  font-size: 16px;
+}
+.footer {
+ border-top: 1.5px solid rgba(201, 200, 200, 0.432);
+
+}
