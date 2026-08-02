@@ -4,7 +4,7 @@
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 body {
-  background-color: lightslategray;
+ background: linear-gradient(to right, #acb6e5, #74ebd5);
 
 }
 .parent {

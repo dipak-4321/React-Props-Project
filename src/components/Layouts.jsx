@@ -8,25 +8,25 @@ const Layouts = (props) => {
       <div className="container">
 
       <div className="header">
-        <img src={props.img} />
+        <img src={props.brandLogo} />
         <button>Save <Bookmark /></button>
       </div>
       <div className="halfs">
 
       <div className="center">
-        <h3>{props.user}<span > 5 days ago</span></h3>
-      <h2>{props.job}</h2>
+        <h3>{props.companyName}<span > {props.datePosted}</span></h3>
+      <h2>{props.post}</h2>
         <div >
-          <h5 className='workdetails'>{props.work1}</h5>
-          <h5 className='workdetails'>{props.work2}</h5>
+          <h5 className='workdetails'>{props.tag1}</h5>
+          <h5 className='workdetails'>{props.tag2}</h5>
         </div>
       </div>
 
       <div className="footer">
         <div className="forfooter">
         <div >
-          <h3>${props.sal}</h3>
-          <p>{props.address}</p>
+          <h3>{props.pay}</h3>
+          <p>{props.location}</p>
         </div>
         <button style={{
           height : 38,
